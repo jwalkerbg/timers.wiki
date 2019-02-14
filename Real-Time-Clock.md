@@ -1,6 +1,6 @@
 ## Real Time Clock.
 
-The Real Time Clock is an application specific device (hardware and/or software). So it must be implemented in the application. It have to have defined a procedure that is called at **RTC_TICK** intervals. This procedure is usually an interrupt responding procedure for the Real Time Clock. This procedure makes the timers \'tick\' by calling their `Tick` macros. Each tick makes timer's counter to increment by one (however forward/backward variable timers may count with diffrent steps).
+The Real Time Clock is an application specific device (hardware and/or software). So it must be implemented in the application. It has to have defined a procedure that is called at **RTC_TICK** intervals. This procedure is usually an interrupt responding procedure for the Real Time Clock. This procedure makes the timers \'tick\' by calling their `Tick` macros. Each tick makes timer's counter to increment by one (however forward/backward variable timers may count with different steps).
 
 Intervals that are measured by the timers are multiples of **RTC_TICK**. The accuracy of the intervals is **1/2 RTC_TICK**. It is convenient to define several time units and this is usually done in the application header file. The example **header.h** contains such definition, assuming that **RTC_TICK** is 10ms:
 
