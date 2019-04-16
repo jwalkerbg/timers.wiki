@@ -17,5 +17,4 @@ h2. Contents.
 [[Asymmetric Continuous Timer]]
 [[Asymmetric Single Pulse Timer]]
 [[Burst Generator]]
-[[Burst Generator With Output]]
 
