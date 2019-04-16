@@ -36,7 +36,7 @@ or
 | `AsymmetricSinglePulseTimerSemiperiod(tag)` | This variable indicates which semiperiod is measured at the moment. `false` means first and `true` means second one. |
 | `AsymmetricSinglePulseTimerState(tag)` | This variable holds the state of the timer output - `lowstate` or `highstate`. |
 | `AsymmetricSinglePulseTimerSemiperiodExpired(tag)` | This flag is raised when the first semiperiod has expired. |
-| `AsymmetricSinglePulseTimerExpired(tag)' | This flag is raised when the second semiperiod has expired. |
+| `AsymmetricSinglePulseTimerExpired(tag)` | This flag is raised when the second semiperiod has expired. |
 
 ### Manipulation macros.
 
